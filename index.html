@@ -1,0 +1,266 @@
+# manbuila<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Sohel Ansari</title>
+
+  <!-- Google Fonts -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <script src="https://kit.fontawesome.com/a076d05399.js" crossorigin="anonymous"></script>
+
+  <style>
+
+    *{
+      margin:0;
+      padding:0;
+      box-sizing:border-box;
+      font-family:'Poppins',sans-serif;
+    }
+
+    body{
+      background:#000;
+      color:white;
+      min-height:100vh;
+      display:flex;
+      justify-content:center;
+      align-items:center;
+      overflow-x:hidden;
+      position:relative;
+    }
+
+    /* Background Blur Glow */
+
+    body::before{
+      content:'';
+      position:absolute;
+      width:500px;
+      height:500px;
+      background:radial-gradient(circle, rgba(255,255,255,0.15), transparent 70%);
+      filter:blur(80px);
+      top:10%;
+      left:50%;
+      transform:translateX(-50%);
+      z-index:0;
+    }
+
+    .container{
+      width:100%;
+      max-width:420px;
+      padding:25px;
+      position:relative;
+      z-index:1;
+    }
+
+    .profile{
+      text-align:center;
+      margin-bottom:25px;
+    }
+
+    .profile img{
+      width:110px;
+      height:110px;
+      border-radius:50%;
+      object-fit:cover;
+      border:3px solid rgba(255,255,255,0.2);
+      margin-bottom:15px;
+    }
+
+    .username{
+      font-size:42px;
+      font-weight:600;
+      margin-bottom:8px;
+    }
+
+    .subtitle{
+      color:#bbb;
+      font-size:16px;
+      margin-bottom:18px;
+    }
+
+    .verified{
+      display:inline-flex;
+      align-items:center;
+      gap:8px;
+      background:rgba(255,255,255,0.08);
+      padding:8px 16px;
+      border-radius:30px;
+      font-size:14px;
+      color:#fff;
+      backdrop-filter:blur(10px);
+    }
+
+    .verified i{
+      color:#00aaff;
+    }
+
+    .socials{
+      display:flex;
+      justify-content:center;
+      gap:25px;
+      margin:30px 0;
+      font-size:28px;
+    }
+
+    .socials a{
+      color:white;
+      transition:0.3s;
+    }
+
+    .socials a:hover{
+      transform:scale(1.15);
+      opacity:0.8;
+    }
+
+    .link-box{
+      width:100%;
+      background:rgba(255,255,255,0.09);
+      border:1px solid rgba(255,255,255,0.08);
+      backdrop-filter:blur(18px);
+      padding:22px;
+      margin-bottom:18px;
+      border-radius:22px;
+      display:flex;
+      align-items:center;
+      justify-content:space-between;
+      text-decoration:none;
+      color:white;
+      transition:0.3s ease;
+    }
+
+    .link-box:hover{
+      transform:translateY(-3px);
+      background:rgba(255,255,255,0.14);
+    }
+
+    .left{
+      display:flex;
+      align-items:center;
+      gap:18px;
+      font-size:18px;
+      font-weight:500;
+    }
+
+    .left i{
+      font-size:26px;
+    }
+
+    .dots{
+      opacity:0.5;
+      font-size:20px;
+    }
+
+    .quote{
+      text-align:center;
+      margin-top:30px;
+      color:#aaa;
+      font-size:14px;
+      line-height:1.6;
+      padding:0 10px;
+    }
+
+  </style>
+</head>
+
+<body>
+
+  <div class="container">
+
+    <!-- Profile -->
+
+    <div class="profile">
+
+      <!-- YOUR IMAGE -->
+      <img src="your-image.jpg" alt="profile">
+
+      <div class="username">@sohelansariiiii</div>
+
+      <div class="subtitle">Digital Creator</div>
+
+      <div class="verified">
+        <i class="fas fa-check-circle"></i>
+        Verified
+      </div>
+
+    </div>
+
+    <!-- Social Icons -->
+
+    <div class="socials">
+
+      <a href="https://instagram.com/sohelansariiiii">
+        <i class="fab fa-instagram"></i>
+      </a>
+
+      <a href="https://tiktok.com/@sohelansariiiii">
+        <i class="fab fa-tiktok"></i>
+      </a>
+
+      <a href="#">
+        <i class="fab fa-discord"></i>
+      </a>
+
+      <a href="mailto:officialsuhelansari77@gmail.com">
+        <i class="fas fa-envelope"></i>
+      </a>
+
+    </div>
+
+    <!-- Buttons -->
+
+    <a class="link-box" href="https://instagram.com/sohelansariiiii">
+
+      <div class="left">
+        <i class="fab fa-instagram"></i>
+        Instagram | Sohel Ansari
+      </div>
+
+      <div class="dots">⋮</div>
+
+    </a>
+
+    <a class="link-box" href="https://tiktok.com/@sohelansariiiii">
+
+      <div class="left">
+        <i class="fab fa-tiktok"></i>
+        TikTok | Sohel Ansari
+      </div>
+
+      <div class="dots">⋮</div>
+
+    </a>
+
+    <a class="link-box" href="#">
+
+      <div class="left">
+        <i class="fab fa-discord"></i>
+        Discord | blayzoricxx
+      </div>
+
+      <div class="dots">⋮</div>
+
+    </a>
+
+    <a class="link-box" href="mailto:officialsuhelansari77@gmail.com">
+
+      <div class="left">
+        <i class="fas fa-envelope"></i>
+        Contact Me
+      </div>
+
+      <div class="dots">⋮</div>
+
+    </a>
+
+    <!-- Quote -->
+
+    <div class="quote">
+      “Maps end, but stories begin where the asphalt fades.”
+    </div>
+
+  </div>
+
+</body>
+</html>
